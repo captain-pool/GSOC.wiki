@@ -138,7 +138,7 @@ Autograph is a functionality of TensorFlow which converts python code to tensorf
 it fetches the result from graph and provides the `EagerTensor` out of it! Pretty dope right?
 To use Autograph, wrapping a function with `tf.function` decorator is enough!
 So the complete code structure to pull out such a trick should look something like this.
-```
+```python3
 def _step_function(data_samples):
   with tf.GradientTape() as tape:
     # Computing loss
