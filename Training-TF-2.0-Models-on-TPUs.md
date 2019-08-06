@@ -92,7 +92,7 @@ if not dealt properly. So, let's tackle one by one.
 Just as stated Earlier the dataset must be in sharded TFRecords. You can obviously go for TFDS (TensorFlow Datasets)
 But last time I checked it was breaking badly.
 - Loading Dataset
-```
+```python3
 import os
 TFRECORDPATH="gs://path/to/folder/in/GCS/bucket/containing/the/sharded/dataset"
 BATCH_SIZE=1024 # Use a size which is a power of 2. Keep it bigger than 8
