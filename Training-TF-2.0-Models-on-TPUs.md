@@ -91,7 +91,7 @@ if not dealt properly. So, let's tackle one by one.
 #### Dataset Loading
 Just as stated Earlier the dataset must be in sharded TFRecords. You can obviously go for TFDS (TensorFlow Datasets)
 But last time I checked it was breaking badly.
-- Loading Dataset
+
 ```python3
 import os
 TFRECORDPATH="gs://path/to/folder/in/GCS/bucket/containing/the/sharded/dataset"
