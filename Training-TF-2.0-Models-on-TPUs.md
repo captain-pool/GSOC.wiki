@@ -164,3 +164,9 @@ while True:
   # DON'T COMPUTE mean of distributed metrics like loss, steps, outside `per_replica_context`, in this case, outside `_step_function`.
 
 ```
+Hope that gives a clear idea of the whole process. Happy Training!
+
+## UPDATE
+
+Well, after a lot of debugging, and reaching out the TPU team, I figured out how to run TPU Strategy using TensorFlow Datasets! Here's a small sample I wrote, to help demonstrate this.
+https://github.com/captain-pool/GSOC/tree/master/E1_TPU_Sample
